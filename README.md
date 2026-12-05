@@ -8,7 +8,7 @@ To prevent non-manifold shapes (such as broken myocardial rings or floating pixe
 
 ##  Project Brief & Research Context
 
-Standard 2D deep learning models trained on volumetric MRI slices suffer from a lack of global spatial context. This results in physically impossible anatomical predictions such as overlapping ventricular cavities or fragmented myocardial walls—that cardiologists would immediately reject. While 3D networks can preserve volumetric continuity, they introduce an (O(N^3) computational tax, leading to VRAM bottlenecks and tiny batch sizes during joint training.
+Standard 2D deep learning models trained on volumetric MRI slices suffer from a lack of global spatial context. This results in physically impossible anatomical predictions such as overlapping ventricular cavities or fragmented myocardial walls that cardiologists would immediately reject. While 3D networks can preserve volumetric continuity, they introduce an (O(N^3) computational tax, leading to VRAM bottlenecks and tiny batch sizes during joint training.
 
 Conversely, existing literature remains heavily siloed:
 1. **Segmentation focused topology papers** (e.g., persistent homology methods using Betti numbers enforce structural constraints but ignore downstream clinical diagnosis while suffering from high per-epoch computational costs.
@@ -80,21 +80,5 @@ cardiac-mri-topology/
 * **Phase 3: Clinical Validation & Thesis Assembly (Months 9–11 / Feb–Apr 2027)**
   * Derived clinical marker calculation (EF, Myocardial Mass, Wall Thickness), final thesis defense.
   * *Target Publication 3:* **Computers in Biology and Medicine** or **Scientific Reports**.
-
----
-
-## 🚀 Quickstart Guide
-
-1. **Clone & Install Dependencies:**
-   ```bash
-   git clone https://github.com/your-username/cardiac-mri-topology.git
-   cd cardiac-mri-topology
-   pip install -r requirements.txt
-   ```
-
-2. **Execute Multi-Task Dry-Run:**
-   ```bash
-   python src/train.py
-   ```
 
 ---
